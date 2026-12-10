@@ -1,8 +1,8 @@
 class ParakeetCli < Formula
   desc "Local speech-to-text CLI powered by NVIDIA Parakeet TDT via ONNX Runtime"
   homepage "https://github.com/lucataco/parakeet-cli"
-  url "https://github.com/lucataco/parakeet-cli/archive/refs/tags/v0.1.13.tar.gz"
-  sha256 "117db54b5969e72676bc65538d7f8376a54e19f10baa7f1d40807b556ca87645"
+  url "https://github.com/lucataco/parakeet-cli/archive/refs/tags/v0.1.14.tar.gz"
+  sha256 "aa2d9dd8867b6f90cb6254aa40c83915bba607bafc8c179c4a637c5f0dc59ff7"
   license "Apache-2.0"
 
   depends_on "rust" => :build
