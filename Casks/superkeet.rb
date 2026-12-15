@@ -1,6 +1,6 @@
 cask "superkeet" do
-  version "1.13.1"
-  sha256 "f2a51e1cdd4b87d59ef4d69f4efcf8e571700ad6993fc45649e6f099e6951a54"
+  version "1.14.0"
+  sha256 "b6d97ca138360f07e77b09e9573d24d6d1ae9123d7f0f83c52408851b827f530"
 
   url "https://github.com/lucataco/superkeet/releases/download/v#{version}/Superkeet-#{version}.zip"
   name "Superkeet"
